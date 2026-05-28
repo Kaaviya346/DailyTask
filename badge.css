@@ -1,0 +1,24 @@
+.body{
+	padding: 20px;
+    	text-align: center;
+	border:10px;
+	}
+.success{
+   	background:green;
+   	color:white;
+    	padding:15px;
+   	border-radius:15px;
+}
+.warning{
+   	background:orange;
+   	color:white;
+	padding:15px;
+    	border-radius:15px;
+
+}
+.error{
+	background:red;
+    	color:white;
+    	padding:15px;
+    	border-radius:15px;
+}
